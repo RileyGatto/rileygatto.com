@@ -3,12 +3,19 @@
     <h2>Work</h2>
   </div>
   <transition name="fade">
-        <div v-show="sections.work">
+        <div v-show="sections.work"> 
+            <div class="Container">
+            <h3>IT Applications Administrator</h3>
+            <h4><a href="https://www.griffith.nsw.gov.au/Home" target="blank">Griffith City Council</a></h4>
+            <h5>April 2026 - Current</h5>
+            </div>
+
             <div class="Container">
             <h3>Trainee IT Support Administrator</h3>
             <h4><a href="https://www.griffith.nsw.gov.au/Home" target="blank">Griffith City Council</a></h4>
-            <h5>August 2025 - Current</h5>
+            <h5>August 2025 - April 2026</h5>
             </div>
+
             <div class="Container">
             <h3>Data Analyst / Developer Internship</h3>
             <h4><a href="https://www.debortoli.com.au" target="blank">De Bortoli Wines</a></h4>
@@ -57,7 +64,7 @@
         <div class="Container">
           <h3>Certificate IV Information Technology</h3>
           <h4><a href="https://www.austrg.com.au" target="blank">ATC</a></h4>
-          <h5>August 2025 - Current</h5>
+          <h5>August 2025 - November 2026</h5>
         </div>
         <div class="Container">
           <h3>Marian Catholic College</h3>
